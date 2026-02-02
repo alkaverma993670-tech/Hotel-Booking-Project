@@ -1,12 +1,12 @@
 # Hotel-Booking-Project
 Hotel Booking Analytics & Optimization (Excel Project)
-Project Description
+**Project Description**
 
 This project is a comprehensive Excel-based Business Analytics model for hotel booking analysis and optimization.
 It uses real booking data to analyze trends, occupancy, seasonal patterns, channel performance, and pricing strategy.
 The project applies data cleaning, statistical analysis, visualization, and optimization techniques (including Excel Solver) to support data-driven hotel management decisions.
 
- What this workbook contains
+ **What this workbook contains**
 🔹 Data Processing
 
           Raw_Dataset – Original hotel booking data
@@ -35,7 +35,7 @@ The project applies data cleaning, statistical analysis, visualization, and opti
             Dashboard – Interactive visual dashboard with charts and KPIs
             Dashboard_PivotTables – Underlying pivot tables supporting the dashboard
 
-🎯 Objective
+ **Objective**
 To help hotel management:
 
             Improve occupancy rate
@@ -44,7 +44,7 @@ To help hotel management:
             Understand customer booking behavior
             Make data-driven business decisions
 
-Tools Used
+**Tools Used**
       Microsoft Excel
       Pivot Tables & Pivot Charts
       Data Cleaning & Analysis
